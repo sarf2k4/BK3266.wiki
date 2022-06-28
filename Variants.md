@@ -6,7 +6,7 @@ There are 2 variants so far, mainly; v2.3 vs 3.1 variants
 Image above is the v2.3 variants of the BK3266. 
 
 # v3.1
-![Front](/sarf2k4/BK3266/blob/main/Variants/NO%20AT%201.jpeg) ![Back](/sarf2k4/BK3266/blob/main/Variants/NO%20AT%202.jpeg)
+![Front](/sarf2k4/BK3266/blob/main/Variants/No%20AT%201.jpeg) ![Back](/sarf2k4/BK3266/blob/main/Variants/No%20AT%202.jpeg)
 
 This one is the v3.1 variants with the following features
 
